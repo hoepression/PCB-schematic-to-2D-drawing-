@@ -1,0 +1,7 @@
+{
+  "components": [
+    {"id": "R1", "type": "resistor", "value": "10k", "pins": {"1": "NET1", "2": "NET2"}},
+    {"id": "LED1", "type": "led", "value": "LED", "pins": {"1": "NET2", "2": "GND"}},
+    {"id": "C1", "type": "capacitor", "value": "100nF", "pins": {"1": "NET1", "2": "GND"}}
+  ]
+}

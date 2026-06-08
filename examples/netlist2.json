@@ -1,0 +1,7 @@
+{
+  "components": [
+    {"id": "U1", "type": "ic", "value": "MCU", "pins": {"1": "VCC", "2": "GND", "3": "IO1", "4": "IO2"}},
+    {"id": "C1", "type": "capacitor", "value": "1uF", "pins": {"1": "VCC", "2": "GND"}},
+    {"id": "J1", "type": "connector", "value": "JTAG", "pins": {"1": "IO1", "2": "IO2"}}
+  ]
+}
